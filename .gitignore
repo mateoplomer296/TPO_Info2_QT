@@ -1,0 +1,20 @@
+# Qt
+build-*/
+*.pro.user
+*.pro.user.*
+*.autosave
+ui_*.h
+moc_*.cpp
+qrc_*.cpp
+*.o
+*.obj
+*.exe
+Makefile*
+.qmake.stash
+
+# MCUXpresso
+Debug/
+Release/
+.metadata/
+*.axf
+*.map
