@@ -137,6 +137,8 @@ void MainWindow::pushButtonEnviarClicked()
 
 void MainWindow:: EnviarTrama(uint8_t tipo, uint8_t id, uint16_t valor)
 {
+    static const char* NOMBRES_POT[NUMPOTENCIOMETROS] = {"Attack", "Decay", "Sustain", "Release", "Mod Freq", "FM index", "Volumen"};
+
     if(m_port)
     {
         QByteArray aux;
@@ -158,11 +160,15 @@ void MainWindow:: EnviarTrama(uint8_t tipo, uint8_t id, uint16_t valor)
                 aux.append('|');
                 aux.append(QByteArray::number(valor));
                 aux.append('|');
+
+                if(id < NUMPOTENCIOMETROS)
+                {
+                    ui->plainTextEdit->appendPlainText(QString("%1 : %2").arg(NOMBRES_POT[id]).arg(valor));
+                }
                 break;
         }
         aux.append('#');
         aux.append('\0');
-        ui->plainTextEdit->appendPlainText(QString::fromLatin1(aux));
         m_port->write(aux);
     }
     else
