@@ -9715,7 +9715,7 @@
     <widget class="QPushButton" name="tecla19">
      <property name="geometry">
       <rect>
-       <x>100</x>
+       <x>60</x>
        <y>70</y>
        <width>41</width>
        <height>91</height>
@@ -9958,7 +9958,7 @@ background-color: rgb(0, 0, 0);</string>
     <widget class="QPushButton" name="tecla20">
      <property name="geometry">
       <rect>
-       <x>140</x>
+       <x>100</x>
        <y>70</y>
        <width>41</width>
        <height>91</height>
@@ -10443,7 +10443,7 @@ background-color: rgb(0, 0, 0);</string>
     <widget class="QPushButton" name="tecla21">
      <property name="geometry">
       <rect>
-       <x>180</x>
+       <x>140</x>
        <y>70</y>
        <width>41</width>
        <height>91</height>
@@ -10928,7 +10928,7 @@ background-color: rgb(0, 0, 0);</string>
     <widget class="QPushButton" name="tecla22">
      <property name="geometry">
       <rect>
-       <x>260</x>
+       <x>220</x>
        <y>70</y>
        <width>41</width>
        <height>91</height>
@@ -11413,7 +11413,7 @@ background-color: rgb(0, 0, 0);</string>
     <widget class="QPushButton" name="tecla23">
      <property name="geometry">
       <rect>
-       <x>300</x>
+       <x>260</x>
        <y>70</y>
        <width>41</width>
        <height>91</height>
@@ -11898,7 +11898,7 @@ background-color: rgb(0, 0, 0);</string>
     <widget class="QPushButton" name="tecla24">
      <property name="geometry">
       <rect>
-       <x>380</x>
+       <x>340</x>
        <y>70</y>
        <width>41</width>
        <height>91</height>
@@ -12383,7 +12383,7 @@ background-color: rgb(0, 0, 0);</string>
     <widget class="QPushButton" name="tecla25">
      <property name="geometry">
       <rect>
-       <x>420</x>
+       <x>380</x>
        <y>70</y>
        <width>41</width>
        <height>91</height>
@@ -12868,7 +12868,7 @@ background-color: rgb(0, 0, 0);</string>
     <widget class="QPushButton" name="tecla26">
      <property name="geometry">
       <rect>
-       <x>460</x>
+       <x>420</x>
        <y>70</y>
        <width>41</width>
        <height>91</height>
@@ -13353,7 +13353,7 @@ background-color: rgb(0, 0, 0);</string>
     <widget class="QPushButton" name="tecla27">
      <property name="geometry">
       <rect>
-       <x>530</x>
+       <x>490</x>
        <y>70</y>
        <width>41</width>
        <height>91</height>
@@ -13862,7 +13862,7 @@ background-color: rgb(0, 0, 0);</string>
     <widget class="QPushButton" name="tecla28">
      <property name="geometry">
       <rect>
-       <x>570</x>
+       <x>530</x>
        <y>70</y>
        <width>41</width>
        <height>91</height>
@@ -14347,7 +14347,7 @@ background-color: rgb(0, 0, 0);</string>
     <widget class="QPushButton" name="tecla29">
      <property name="geometry">
       <rect>
-       <x>650</x>
+       <x>610</x>
        <y>70</y>
        <width>41</width>
        <height>91</height>
@@ -14832,7 +14832,7 @@ background-color: rgb(0, 0, 0);</string>
     <widget class="QPushButton" name="tecla30">
      <property name="geometry">
       <rect>
-       <x>690</x>
+       <x>650</x>
        <y>70</y>
        <width>41</width>
        <height>91</height>
@@ -15317,7 +15317,7 @@ background-color: rgb(0, 0, 0);</string>
     <widget class="QPushButton" name="tecla31">
      <property name="geometry">
       <rect>
-       <x>730</x>
+       <x>690</x>
        <y>70</y>
        <width>41</width>
        <height>91</height>

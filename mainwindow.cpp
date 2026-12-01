@@ -23,8 +23,8 @@ MainWindow::MainWindow(QWidget *parent) :
 
     static const uint8_t MAPA_TECLAS[NUMTECLAS] =
     {
-        0, 2, 4, 5, 7, 9, 11, 12, 14, 16, 17, 19, 21, 23, 24, 26, 28, 29, 31,  // blancas
-        1, 3, 6, 8, 10, 13, 15, 18, 20, 22, 25, 27, 30                          // negras
+        0, 2, 4, 6, 7, 9, 11, 12, 14, 16, 18, 19, 21, 23, 24, 26, 28, 30, 31,  // blancas
+        1, 3, 5, 8, 10, 13, 15, 17, 20, 22, 25, 27, 29                          // negras
     };
 
 
